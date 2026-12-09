@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/:page(features|waitlist|about|faqs|contact|privacy|terms)",
+      "destination": "/index.html"
+    }
+  ]
+}

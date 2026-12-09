@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://campiva.com.ng/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://campiva.com.ng/features</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://campiva.com.ng/waitlist</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://campiva.com.ng/about</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://campiva.com.ng/faqs</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://campiva.com.ng/contact</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://campiva.com.ng/privacy</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://campiva.com.ng/terms</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
+</urlset>
